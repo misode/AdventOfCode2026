@@ -1,0 +1,7 @@
+[project]
+name = "advent-of-code-2026"
+version = "0.1.0"
+description = "My Advent of Code 2026 solution"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
